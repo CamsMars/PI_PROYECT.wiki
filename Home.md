@@ -36,4 +36,5 @@ Welcome to the MIAW wiki!
 
 ## 3. Activities
 
-   1 [Product Vision](ProductVision.md)
+   1. [Product Vision](ProductVision.md)
+   2. [Domain Model] (DomainModel.md)
