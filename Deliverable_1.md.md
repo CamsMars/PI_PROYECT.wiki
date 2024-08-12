@@ -36,7 +36,7 @@ MIUW is not a critical application in terms of safety or vital operation, but th
 Because MIUW handles personal data, security is a primary concern. Protection against unauthorized access, data encryption, and proper management of user credentials are essential to avoid potential security vulnerabilities.
 * k) Physical/mental considerations:
 No significant physical or mental limitations are anticipated in the use of MIUW, as it is designed to be an intuitive and accessible tool. However, the interface and interaction should be kept simple so as not to cause cognitive overload, especially when interacting with less technologically experienced users.
-## 1.4 Definitios
+## 1.4 Definitions
 * AI (Artificial Intelligence): Technology that enables machines to perform tasks that normally require human intelligence, such as learning, problem-solving, and data analysis. In MIUW, it refers to artificial intelligence used to analyze user-provided descriptions and generate music recommendations.
 * API (Application Programming Interface): A set of protocols and tools that allow different applications to communicate with each other. In the context of MIUW, it refers to the Spotify API used to generate and manage personalized playlists.
 * Chatbot: A computer program designed to simulate a conversation with human users. In MIUW, the chatbot is used to interact with users, collect their descriptions of situations and feelings, and analyze this data to generate personalized playlists.
@@ -84,7 +84,7 @@ Developing wise these are some of the tools, libraries and packages we will be u
 ### Interface
 |Name Item|Description or propose|Source destination i/o|Units of Measure|Timing|Relationship to other|window format|Data format|endmessage|
 |---------|------                |-----                 |---             |---   |---                  |---          |---        |---       |
-|Muslist|Interact tab to modify the music list|Input tex tab|String length|when interact|Muscis API and IA|tex tab|String|NONE|
+|Muslist|Interact tab to modify the music list|Input text tab|String length|when interact|Musics API and IA|text tab|String|NONE|
 ## 3.2 Functions
 |Code|Requirement|
 |--- |---        |
@@ -107,10 +107,10 @@ Developing wise these are some of the tools, libraries and packages we will be u
 |FN16|IA report Bad behavior|
 |FN17|IA report suspicious of Mental Care|
 |FN18|Commands list for easy or special access|
-|FN19|Darck Mode Option|
+|FN19|Dark Mode Option|
 |FN20|API for others platforms and merge lists|
 ## 3.3 Usability Requirements
-|Code|Reqierement|Definition|
+|Code|Requirement|Definition|
 |--- |---        |---       |
 |UR00|Over easy Reading|must be Easy to read for the User|
 |UR01|Easy Chatbot|IA Must Understand the modifications that User wants to do|
@@ -118,7 +118,7 @@ Developing wise these are some of the tools, libraries and packages we will be u
 |UR03|Easy List|Easy possibility to modify playlist|
 |UR04|Fast|System May be Efficient and faster|
 ## 3.4 Performance Requirements
-|Code|Requierment|Definition|
+|Code|Requirement|Definition|
 |--- |---        |---       |
 |PR00|Capacity|The system must support a high amount of Users|
 |PR01|Fast Learning|IA must Update his information about the User when it gets updated|
@@ -132,9 +132,9 @@ Developing wise these are some of the tools, libraries and packages we will be u
 |DBR1|Playlist save|List, name, URL|when play any song of the playlist|USER and IA can modify|USER, IA|
 |DBR2|User data where IA can find information about the user to choose music|List String|when user plays any song|IA and User can modify|USER|
 |DBR3|song with relationship where IA can recognize as principal for any feeling|List String|when play same song many times|IA and User Can Modify|USER, IA|
-|DBR4|Modify log to reverser and make auditory|String|When User and IA modify|USER, Admin|USER, System|
-## 3.6 Desing Contraints
-|Code|Requirement|Descripction|
+|DBR4|Modify log to reverse and make auditory|String|When User and IA modify|USER, Admin|USER, System|
+## 3.6 Design Constraints
+|Code|Requirement|Description|
 |--- |---        |---         |
 |DC00|API limitations|few things that we want to do are limited by API of the platform|
 |DC01|Website limitation|make an easy ecosystem isn't comfortable for User on a website|
