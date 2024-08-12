@@ -71,5 +71,47 @@ No significant physical or mental limitations are anticipated in the use of MIUW
 |---------|------                |-----                 |---             |---   |---                  |---          |---        |---       |
 |Muslist|Interact tab to modify the music list|Input tex tab|String length|when interact|Muscis API and IA|tex tab|String|NONE|
 ## .2 Functions
+|Code|Requirement|
+|--- |---        |
+|FN00|The user can choose how long could be the playlist|
+|FN01|The user can add or remove specifics songs of the playlist|
+|FN02|Have to be a User history for the IA to know more about the User|
+|FN03|another IA will create an Image Canva for playlist|
+|FN04|Must have an API connection to Spotify|
+|FN05|An easy questions list for first User access|
+|FN06|The IA model must modify specifics songs|
+|FN07|Design Minimalist for mobile Access|
+|FN08|Have a Data Base no structured |
+|FN09|IA integration GPT-LLAMA to improve results|
+|FN10|Share options between Users|
+|FN11|IA Chatbot can make recommendations|
+|FN12|Possibility of Friend request between Users|
+|FN13|IA Suggest feeling states of Friends|
+|FN14|Privacy Options for IA digestions to Friends|
+|FN15|Notification System for IA suggestions and Frd Request|
+|FN16|IA report Bad behavior|
+|FN17|IA report suspicious of Mental Care|
+|FN18|Commands list for easy or special access|
+|FN19|Darck Mode Option|
+|FN20|API for others platforms and merge lists|
+## .3 Usability Requirements
+|Code|Reqierement|Definition|
+|--- |---        |---       |
+|UR00|Over easy Reading|must be Easy to read for the User|
+|UR01|Easy Chatbot|IA Must Understand the modifications that User wants to do|
+|UR02|User Profile|A Specific tab for User Information|
+|UR03|Easy List|Easy possibility to modify playlist|
+|UR04|Fast|System May be Efficient and faster|
+## .4 Performance Requirements
+|Code|Requierment|Definition|
+|--- |---        |---       |
+|PR00|Capacity|The system must support a high amount of Users|
+|PR01|Fast Learning|IA must Update his information about the User when it gets updated|
+|PR02|Low LAG|Server must Respond in less than 250ms|
+|PR03|high history|User information will have the same Capacity as IA tokens|
+|PR04|More than Stereo|Sound Quality must be equal or higher than original platform|
+## 3.5 Logical Database Requirements
+|Code|Description|Type|Frecuency|Access Capabilities|Data Retentios R|
+|--- |---        |--- |---      |---                |      ---       |
 
 ***
