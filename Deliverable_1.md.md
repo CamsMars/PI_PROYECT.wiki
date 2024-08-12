@@ -111,7 +111,16 @@ No significant physical or mental limitations are anticipated in the use of MIUW
 |PR03|high history|User information will have the same Capacity as IA tokens|
 |PR04|More than Stereo|Sound Quality must be equal or higher than original platform|
 ## 3.5 Logical Database Requirements
-|Code|Description|Type|Frecuency|Access Capabilities|Data Retentios R|
+|Code|Description|Type|Frequency|Access Capabilities|Data Retention R|
 |--- |---        |--- |---      |---                |      ---       |
-
+|DBR0|Security and authentication|Email, Name, password (Strings)|When IP Change|User Can Update|USER|
+|DBR1|Playlist save|List, name, URL|when play any song of the playlist|USER and IA can modify|USER, IA|
+|DBR2|User data where IA can find information about the user to choose music|List String|when user plays any song|IA and User can modify|USER|
+|DBR3|song with relationship where IA can recognize as principal for any feeling|List String|when play same song many times|IA and User Can Modify|USER, IA|
+|DBR4|Modify log to reverser and make auditory|String|When User and IA modify|USER, Admin|USER, System|
+## 3.6 Desing Contraints
+|Code|Requirement|Descripction|
+|--- |---        |---         |
+|DC00|API limitations|few things that we want to do are limited by API of the platform|
+|DC01|Website limitation|make an easy ecosystem isn't comfortable for User on a website|
 ***
