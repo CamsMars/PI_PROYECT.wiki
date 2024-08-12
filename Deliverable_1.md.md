@@ -49,18 +49,33 @@ No significant physical or mental limitations are anticipated in the use of MIUW
 * XON-XOFF: Software flow control protocol used to manage data transmission in serial communications. Although not directly mentioned in MIUW, it is relevant to understanding how communications are handled between different systems and platforms.
 * ACK-NACK: Protocol signal used for the confirmation or denial of data reception in a transmission. This type of protocol is relevant to ensure that interactions between MIUW and the Spotify API are performed correctly and without loss of information.
 ***
-# 2
+# 2 References
+Aside from the time inversion, the cost of the project is primary centered in the use of external APIs such as OpenAI's chatGPT, Meta's Llama 3.1 and Spotify's. However in the case of Llama and Spotify's APIs are free to public and commercial use under certain terms. OpenAI's chatGPT API for other part have a different margin of prices measured in usage and amount of data. More information about OpenAI's prices: https://openai.com/api/pricing/. There's also a cost involving the server hosting for the application, However a free option is more viable for the current state of the project.
 
+For more information about Spotify's and Meta's Llama 3.1 APIs:
 
+https://llamaimodel.com/price/
 
+https://developer.spotify.com/terms
 
+https://developer.spotify.com/policy
 
+https://developer.spotify.com/compliance-tips
 
+There hasn't been any surveys done yet. With this application we want to make an immersive experience for the purpose of discovering or listening songs that will match with your current situation and feelings. From personal experience this tool can be a help to people who want to improve their experiences or want a helping hand in music in some situations but can't find the right songs. Our app will hep them with this.
 
+Developing wise these are some of the tools, libraries and packages we will be using. This list may expand in the future depending on the project requirements that may arise later
 
-
+* Spotify's Web API:
+ * https://developer.spotify.com/documentation/web-api
+* Django:
+ * https://docs.djangoproject.com/en/5.1/
+* HTML:
+ * https://developer.mozilla.org/en-US/docs/Web/HTML
+* CSS:
+ * https://developer.mozilla.org/en-US/docs/Web/CSS
 ***
-# 3
+# 3 Specific Requirements
 ## 3.1 External Interfaces
 ### Interface
 |Name Item|Description or propose|Source destination i/o|Units of Measure|Timing|Relationship to other|window format|Data format|endmessage|
