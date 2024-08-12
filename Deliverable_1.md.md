@@ -36,7 +36,7 @@ MIUW is not a critical application in terms of safety or vital operation, but th
 Because MIUW handles personal data, security is a primary concern. Protection against unauthorized access, data encryption, and proper management of user credentials are essential to avoid potential security vulnerabilities.
 * k) Physical/mental considerations:
 No significant physical or mental limitations are anticipated in the use of MIUW, as it is designed to be an intuitive and accessible tool. However, the interface and interaction should be kept simple so as not to cause cognitive overload, especially when interacting with less technologically experienced users.
-## .4 Definitios
+## 1.4 Definitios
 * AI (Artificial Intelligence): Technology that enables machines to perform tasks that normally require human intelligence, such as learning, problem-solving, and data analysis. In MIUW, it refers to artificial intelligence used to analyze user-provided descriptions and generate music recommendations.
 * API (Application Programming Interface): A set of protocols and tools that allow different applications to communicate with each other. In the context of MIUW, it refers to the Spotify API used to generate and manage personalized playlists.
 * Chatbot: A computer program designed to simulate a conversation with human users. In MIUW, the chatbot is used to interact with users, collect their descriptions of situations and feelings, and analyze this data to generate personalized playlists.
