@@ -13,8 +13,8 @@ Welcome to the MIAW wiki!
  
    1. [Weekly 1: 2024-07-25](Weekly-1.md)
    2. [Weekly 2: 2024-07-29](Weekly-2.md)
-   3. [Weekly 3: 2024-08-05](#)
-   4. [Weekly 4: 2024-08-12](#)
+   3. [Weekly 3: 2024-08-05](Weekly-3.md)
+   4. [Weekly 4: 2024-08-12](Weekly-4.md)
    5. [Weekly 5: 2024-08-19](#)
    6. [Weekly 6: 2024-08-26](#)
    7. [Weekly 7: 2024-09-02](#)
