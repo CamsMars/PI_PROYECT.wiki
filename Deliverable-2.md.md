@@ -1,15 +1,16 @@
 # 1. Architecture & Data
 
 * ### 1. Deployment Diagram
+
 ---------------------------
----------------------------
-* ### 2. Component Diagram 
+
+* ### 2. Component Diagram
 ![](https://i.imgur.com/RFDX777.jpeg)
 --------------------------------
 
 * ### 3. Data Model
--------------------
 
+-------------------
 
 # 2. Mockups
 
