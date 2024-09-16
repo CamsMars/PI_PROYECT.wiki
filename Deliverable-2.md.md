@@ -1,10 +1,15 @@
 # 1. Architecture & Data
 
 * ### 1. Deployment Diagram
+---------------------------
+![]()
 
 * ### 2. Component Diagram 
+![](https://imgur.com/a/4HVIzr8)
 
 * ### 3. Data Model
+-------------------
+![]()
 
 
 # 2. Mockups
