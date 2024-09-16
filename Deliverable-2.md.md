@@ -8,4 +8,4 @@
 
 4. Project Management:
 * [Weekly Meetings](https://github.com/CamsMars/PI_PROYECT/wiki#1-weekly-meetings)
-* [Retrospective](#)
+* [Retrospective](https://github.com/CamsMars/PI_PROYECT/wiki#2-retrospective)
