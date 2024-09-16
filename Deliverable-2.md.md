@@ -4,7 +4,7 @@
 ---------------------------
 ---------------------------
 * ### 2. Component Diagram 
-![](https://imgur.com/RFDX777)
+![](https://i.imgur.com/RFDX777.jpeg)
 --------------------------------
 
 * ### 3. Data Model
