@@ -1,7 +1,7 @@
 # 1. Architecture & Data
 
 * ### 1. Deployment Diagram
-
+![](https://i.imgur.com/CXiWee0.jpeg)
 ---------------------------
 
 * ### 2. Component Diagram
@@ -9,14 +9,16 @@
 --------------------------------
 
 * ### 3. Data Model
-
+![](https://i.imgur.com/uJ8R9vr.jpeg)
 -------------------
 
 # 2. Mockups
+![](https://i.imgur.com/GC9TISL.jpeg)
+![](https://i.imgur.com/26dTqkf.jpeg)
+![](https://i.imgur.com/9SLpbzj.jpeg)
 
-
-# 3. Requirements & README
-### [Requirements](https://github.com/CamsMars/PI_PROYECT/blob/658996757dcec066805a6d46c2f2522af779eb6c/MIUW/requirements.txt) & [README](https://github.com/CamsMars/PI_PROYECT/blob/dd6af1d2a345b424ed1631dde8cc4fbffd11548d/README.md)
+# 3. Repository
+### [Repository](https://github.com/CamsMars/PI_PROYECT/)
 
 # 4. Video
 
