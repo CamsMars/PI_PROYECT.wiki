@@ -1,7 +1,7 @@
 ### Santiago
-> *
-> *
-> *
+> * Se ayudo con el diseño de la identidad de la marca. Se continuo investigando diferentes acercamientos para integrar las funcionalidades de la Api de spotify de manera efectiva
+> * Problemas entendiendo como hacer las llamadas correctamente desde el entorno de django
+> * Continuar con la implementación de las funciones relacionadas a la Api de spotify
 
 ### Camila
 > * Diseñamos el logo, definimos la paleta de colores de forma estratégica, buscando generar una identidad de marca.
