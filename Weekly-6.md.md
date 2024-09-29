@@ -1,4 +1,7 @@
-### S
+### Santiago:
+> * Se hizo la estructura de Tokens de la Api de Spotify
+> * No hubieron problemas
+> * Hacer llamadas a la Api para recibir datos relevantes y hacer la creación de playlist.
 
 ### Camila:
 > * Se diseñó un boceto para definir la estructura del proyecto.
