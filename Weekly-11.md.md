@@ -1,4 +1,8 @@
-### S
+### Santiago
+> *
+> *
+> *
+
 ### Camila
 > * Diseñamos el logo, definimos la paleta de colores de forma estratégica, buscando generar una identidad de marca.
 > * Indecisión al integrar los colores de Spotify y asociarlos al proyecto.
