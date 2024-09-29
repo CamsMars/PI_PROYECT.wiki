@@ -9,5 +9,5 @@
 > * Se hará un feedback y definiran próximos pasos para la continuación del proyecto.
 ### Johan
 > * no se completo alguna tarea concreta
-> * fue establecido nuevo modelo de IA para utilizar, se deberá indagar acerca de la API
-> * realizar investigacion acerca de la API de Gemini IA relizacion de ajuste de base de datos
+> * no se ha precentado inconvenientes
+> * preparar la base de datos con funciones del front y IA API
