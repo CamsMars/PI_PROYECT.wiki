@@ -1,4 +1,8 @@
-### S
+### Santiago
+> * Se soluciono el error que impedia la autentificación del usuario con la Api de Spotify
+> * Aun no es posible crear playlist
+> * Hacer posible la creación de una playlist mediante llamadas a la Api desde la aplicación
+
 ### Camila
 > * Se adelanto el front del proyecto.
 > * Vinculación de html y css.
