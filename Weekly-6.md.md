@@ -1,7 +1,7 @@
 ### S
 
 ### Camila:
-> * Se diseñó un boceto y diagrama de despliegue para definir la estructura del proyecto.
+> * Se diseñó un boceto para definir la estructura del proyecto.
 > * No se presentaron inconvenientes.
 > * Se empezará a hacer el front implementando html, css y bootstrap.
 
