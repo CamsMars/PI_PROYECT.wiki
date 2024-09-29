@@ -1,4 +1,8 @@
-### S
+### Santiago
+> * Se logro recibir una respuesta de la Api de Spotify con la información de las playlist del usuario autentificado
+> * Aun no se logran crear playlist desde la aplicación
+> * Avanzar con las funcionalidades relacionadas a la Api de Spotify
+
 ### Camila
 > * Se realizó y organizó la entrega tres, además de socializar cada aspecto en particular, es decir, cada requisito del cual cada uno estaba encargado..
 > * Vinculación front y back.
