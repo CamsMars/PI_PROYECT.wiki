@@ -16,7 +16,7 @@ Changes made:
 --------------------------------
 
 * ### 3. Data Model
-![](https://i.imgur.com/uJ8R9vr.jpeg)
+![](https://i.imgur.com/2qvFpys.jpeg)
 -------------------
 
 # 2. Corporate Image
