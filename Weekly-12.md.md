@@ -1,5 +1,7 @@
 ### Santiago
-> * hh
+> * Se soluciono el error que impedia crear playlist nuevas, se agrego la funcion para buscar canciones y agregar canciones a las playlist creadas. Tambien se implemento el web player de spotify para reproducir canciones desde la web
+> * La funcion de modificar playlist no funciona aun y a veces se producen problemas con la autentificacion de tokens a la hora de usar las funciones de la api de spotify
+> * Se planea terminar de pulir el uso de estas funciones para empezar su implementacion con el chatbot 
 
 ### Camila
 > * hh
