@@ -4,7 +4,9 @@
 > * Se planea terminar de pulir el uso de estas funciones para empezar su implementacion con el chatbot 
 
 ### Camila
-> * hh
+> * Modificamos todo el front y la parte del logotipo, logo, paleta de colores y slogan. También hicimos la integración finalemente del chatbot.
+> * La integración con el chatbot fue complicada porque no se generaba una respuesta válida.
+> * Se planea hacer feedback del sprint 3, corregir los diagramas y delegar tareas.
 
 ### Johan
 > * Se creo con exito la Base de datos y su disposicion para implementar con los HTML || el servicio de Login fue implementado con exito
