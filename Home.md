@@ -22,7 +22,7 @@ Welcome to the MIUW wiki!
    9. [Weekly 9: 2024-09-16](Weekly-9.md)
    10. [Weekly 10: 2024-09-23](Weekly-10.md)
    11. [Weekly 11: 2024-09-30](Weekly-11.md)
-   12. [Weekly 12: 2024-10-07](Weekly-12.md)
+   12. [Weekly 12: 2024-10-17](Weekly-12.md)
    13. [Weekly 13: 2024-10-21](#)
    14. [Weekly 14: 2024-10-28](#)
    15. [Weekly 15: 2024-11-04](#)
