@@ -1,8 +1,10 @@
 ### Santiago
-> * 
+> * Se hizo investigacion y planificacion para empezar la union de la api de spotify junto con el chatbot
+> * No hay inconvenientes
+> * Se planea revisar los diagramas para mejorarlos tambien empezar a hacer la vinculacion de la api de spotify con el chatbot
 
 ### Camila
-> * Se distribuyeron y delegaron tareas, para vicnular ambas apis, crear un historial del chatbot y organizar la base de datos.
+> * Se distribuyeron y delegaron tareas, para vincular ambas apis, crear un historial del chatbot y organizar la base de datos.
 > * No se han presentado aun inconvenientes porque estamos en la parte investigativa.
 > * Se planea avanzar en las tareas delegadas para luego vincularlas, y terminar de organizar el front.
 
