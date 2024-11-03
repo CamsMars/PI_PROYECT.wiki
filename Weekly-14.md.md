@@ -9,6 +9,6 @@
 > * Se realizará el historial del chatbot y tambien se terminara de aplicar el front al login.
 
 ### Johan
-> * 
-> * 
-> * 
+> * Fue concretado los servicios de la base de datos
+> * Sin problematicas adicionales
+> * Se planea asistir en el desarrollo del historial de Chat desde la Base de Datos
