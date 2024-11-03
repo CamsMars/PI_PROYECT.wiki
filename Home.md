@@ -24,8 +24,8 @@ Welcome to the MIUW wiki!
    11. [Weekly 11: 2024-09-30](Weekly-11.md)
    12. [Weekly 12: 2024-10-17](Weekly-12.md)
    13. [Weekly 13: 2024-10-21](Weekly-13.md)
-   14. [Weekly 14: 2024-10-28](#)
-   15. [Weekly 15: 2024-11-04](#)
+   14. [Weekly 14: 2024-10-28](Weekly-14.md)
+   15. [Weekly 15: 2024-11-04](Weekly-15.md)
  
 ## 2. Retrospective
  
