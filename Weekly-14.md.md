@@ -1,7 +1,7 @@
 ### Santiago
-> * 
-> * 
-> * 
+> * Se empezo a trabajar en la integracion del chatbot con la API de spotify
+> * Sin problemas aun
+> * Continuar con el desarrollo de la integracion del chatbot con la API de Spotify
 
 ### Camila
 > * Se investigo y planteo como hacer el historial del chatbot y vincularla la base de datos.
