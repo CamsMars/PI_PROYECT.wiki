@@ -1,5 +1,7 @@
 ### Santiago
-> *
+> * Se continua con el trabajo de la integración del chatbot y la API de Spotify
+> * Algunos problemas porteando las funciones para que se comuniquen correctamente con el chatbot
+> * Se espera finalizar a lo largo de la semana
 
 ### Camila
 > * 
