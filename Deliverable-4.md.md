@@ -26,6 +26,7 @@
 ### 3.1 Deployment View
 
 ### 3.2 Implementation View
+![](https://i.imgur.com/AT71kll.png)
 
 ### 3.3 Data Model
 
