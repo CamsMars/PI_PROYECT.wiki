@@ -4,8 +4,8 @@ Welcome to the MIUW wiki!
  
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable-1.md)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverable-2.md)
-3. [Deliverable 3: MVP](Deliverable-3.nd)
-4. [Deliverable 4: MVP + Documentation](#)
+3. [Deliverable 3: MVP](Deliverable-3.md)
+4. [Deliverable 4: MVP + Documentation](Deliverable-4.md)
  
 # Reports
  
