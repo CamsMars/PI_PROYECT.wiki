@@ -47,6 +47,12 @@ Although the web player requirement was made standalone before it couldn't be in
 
 ---------------------------------
 # 5 Future Work
+Add unfinished functionalities like being able to access all user playlist instead of only the ones created with the chatbot
+Implement the web player with the chatbot
+Lock the spotify authentification to just one user
+Improve the prompt manage by the chatbot
+Improve the profile field making the user able to use the chat without filling the entire form
+Improve the page to lock some functions behind the login
 
 ---------------------------------
 # 6 Repository
