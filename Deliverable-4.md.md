@@ -16,6 +16,7 @@
 |FR11|Chat History|YES|
 |FR12|Gemini AI model integration|YES|
 |RQF01|El usuario podrá tener una descripción general|YES|
+Although the web player requirement was made standalone before it couldn't be integrated with the chatbot so it is marked as NO
 
 -------------------------------
 # 2 Infographic
