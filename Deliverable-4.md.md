@@ -24,11 +24,13 @@
 # 3 System Design
 
 ### 3.1 Deployment View
+![](https://i.imgur.com/2yRfjSt.jpeg)
 
 ### 3.2 Implementation View
 ![](https://i.imgur.com/AT71kll.png)
 
 ### 3.3 Data Model
+![](https://i.imgur.com/ks1V7x7.jpeg)
 
 ---------------------------------
 # 4 Usability Analysis
