@@ -43,7 +43,7 @@ Although the web player requirement was made standalone before it couldn't be in
 |No queda muy claro que debes crear el usuario antes de poder usar el chat lo que es confuso|Poner una redirección al signup antes de dejar acceder a la pagina del chatbot|No|
 |El fondo de la pagina principal puede mejorar y tal vez deberian hacer los botones mas grandes o diferentes para que se sienta moderna la pagina|Tratar de hacer un front-end mas claro y visualmente agradable|No|
 |Es molesto que debas llenar todo el formulario del perfil para poder usar el chat|Agregar la funcionalidad de permitir chatear incluso si algunos datos de usuario no han sido proporcionados|No|
-|No es muy claro de ser lo que hay que hacer en un inicio para poder usar correctamente la aplicacion|Explicar correctamente en el front en que se debe hacer para poder usar el chat|No|
+|No es muy claro que es lo que hay que hacer en un inicio para poder usar correctamente la aplicacion|Explicar correctamente en el front en que se debe hacer para poder usar el chat|No|
 
 ---------------------------------
 # 5 Future Work
